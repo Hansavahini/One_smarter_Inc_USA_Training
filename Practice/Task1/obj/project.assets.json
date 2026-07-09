@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\.NET Practice\\Task1\\Task1.csproj",
+      "projectUniqueName": "c:\\.NET Practice\\Practice\\Task1\\Task1.csproj",
       "projectName": "Task1",
-      "projectPath": "C:\\.NET Practice\\Task1\\Task1.csproj",
+      "projectPath": "c:\\.NET Practice\\Practice\\Task1\\Task1.csproj",
       "packagesPath": "C:\\Users\\hansa\\.nuget\\packages\\",
-      "outputPath": "C:\\.NET Practice\\Task1\\obj\\",
+      "outputPath": "c:\\.NET Practice\\Practice\\Task1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
