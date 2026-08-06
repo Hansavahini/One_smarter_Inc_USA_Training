@@ -1,24 +1,21 @@
 {
   "version": 2,
-  "dgSpecHash": "2Jj5XMSiUp8=",
+  "dgSpecHash": "swttjsATQxw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Daily_Assignment\\27july\\27july.csproj",
+  "projectFilePath": "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Daily_Assignment\\27july\\27july.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\91932\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.10\\microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
-    "C:\\Users\\91932\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+    "C:\\Users\\hansa\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.10\\microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
+    "C:\\Users\\hansa\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
   ],
   "logs": [
     {
-      "code": "NU1903",
+      "code": "NU1900",
       "level": "Warning",
-      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Daily_Assignment\\27july\\27july.csproj",
+      "message": "Error occurred while getting package vulnerability data: The download of 'https://api.nuget.org/v3-vulnerabilities/2026.07.24.23.40.32/vulnerability.base.json' timed out because no data was received for 60000ms.",
+      "projectPath": "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Daily_Assignment\\27july\\27july.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Daily_Assignment\\27july\\27july.csproj",
-      "libraryId": "Microsoft.OpenApi",
-      "targetGraphs": [
-        "net10.0"
-      ]
+      "filePath": "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Daily_Assignment\\27july\\27july.csproj",
+      "targetGraphs": []
     }
   ]
 }

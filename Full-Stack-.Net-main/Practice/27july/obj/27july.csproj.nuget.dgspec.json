@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Practice\\27july\\27july.csproj": {}
+    "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Practice\\27july\\27july.csproj": {}
   },
   "projects": {
-    "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Practice\\27july\\27july.csproj": {
+    "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Practice\\27july\\27july.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Practice\\27july\\27july.csproj",
+        "projectUniqueName": "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Practice\\27july\\27july.csproj",
         "projectName": "27july",
-        "projectPath": "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Practice\\27july\\27july.csproj",
-        "packagesPath": "C:\\Users\\91932\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\91932\\OneDrive\\Desktop\\Full Stack .Net\\Practice\\27july\\obj\\",
+        "projectPath": "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Practice\\27july\\27july.csproj",
+        "packagesPath": "C:\\Users\\hansa\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hansa\\Downloads\\Full-Stack-.Net-main\\Full-Stack-.Net-main\\Practice\\27july\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\91932\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\hansa\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -89,7 +88,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
